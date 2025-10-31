@@ -1,0 +1,32 @@
+1. dashboard
+    - order | detail 
+    - Revaue today <done>
+2. product
+    - list <done>
+    - detail <done>
+    - CRUD <done>
+3. profile
+    - change pass <done>
+5. common
+    - login  <done>
+    - not found
+    - forgot pass
+6. category <done>
+7. author <done>
+8. chat
+
+
+
+
+https://www.zoho.com/inventory/inventory-software-demo/#/home/inventory-dashboard?utm_source=zalo&utm_medium=zalo&utm_campaign=zalo
+admin: https://demo.dashboardpack.com/sales-html/#
+
+
+sửa:
+tạo product trước khi tạo inventory
+-> ko set số lượng trực tiếp trong product
+-> set thông qua inventory
+
+tạo inevntory sẽ chọn product các product để import
+=> nhập hàng từ nhà cung cấp nào
+=> khi điều chỉnh giá bán ra và nhập trong inventory => update vào product
